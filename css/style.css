@@ -62,7 +62,38 @@ nav ul {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --text: #000000;
+    --link: #0000aa;
+    --border: #000000;
+  }
+
+  * {
+    background-image: none !important;
+  }
+
+  a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .card,
+  nav a,
+  button {
+    border: 2px solid var(--border);
+  }
+}
+
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --surface: #000000;
+    --text: #ffffff;
+    --link: #ffff00;
+    --border: #ffffff;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
