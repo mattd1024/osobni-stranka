@@ -1,3 +1,27 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --surface: rgba(240, 244, 248, 0.85);
+  --text: #111111;
+  --link: #0052cc;
+  --border: #cccccc;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--link);
+}
+
+.card {
+  background-color: var(--surface);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--border);
+}
+
 img {
   max-width: 100%;
   height: auto;
@@ -29,7 +53,11 @@ nav ul {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #121212;
+    --surface: rgba(30, 30, 30, 0.85);
+    --text: #f2f2f2;
+    --link: #66b2ff;
+    --border: #444444;
   }
 }
 
