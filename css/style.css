@@ -25,6 +25,11 @@ a:hover {
   transform: translateY(-1px);
 }
 
+:focus-visible {
+  outline: 3px solid var(--link);
+  outline-offset: 2px;
+}
+
 .card {
   background-color: var(--surface);
   backdrop-filter: blur(6px);
