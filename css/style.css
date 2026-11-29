@@ -139,5 +139,20 @@ nav ul {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  * {
+    forced-color-adjust: auto;
+  }
+
+  .card,
+  nav a,
+  button {
+    border: 2px solid ButtonBorder;
+    background-color: Canvas;
+    color: CanvasText;
+  }
+
+  a {
+    color: LinkText;
+    text-decoration: underline;
+  }
 }
