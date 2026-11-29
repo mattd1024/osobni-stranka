@@ -112,16 +112,6 @@ nav ul {
   }
 }
 
-@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
-  :root {
-    --bg: #000000;
-    --surface: #000000;
-    --text: #ffffff;
-    --link: #ffff00;
-    --border: #ffffff;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -138,7 +128,14 @@ nav ul {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root {
+    --surface: #f0f4f8;
+  }
+
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
